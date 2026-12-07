@@ -52,9 +52,4 @@ Spotify_dashboard_tooltip.png| Interactive tooltip screenshot
 2. Open it using Microsoft Power BI Desktop.
 3. Explore the dashboard and interact with the available filters and visualizations.
 
-👩‍💻 Author
 
-T. Sai Sharanya
-B.Tech – Computer Science and Engineering (AI & ML)
-
-Interested in Data Analytics, Data Visualization and Business Intelligence.
